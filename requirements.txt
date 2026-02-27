@@ -1,0 +1,13 @@
+# UI & server
+streamlit>=1.28.0
+
+# LLM
+groq>=0.4.0
+
+# PDF & RAG
+pypdf>=3.0.0
+sentence-transformers>=2.2.0
+chromadb>=0.4.0
+
+# Env
+python-dotenv>=1.0.0
